@@ -1,0 +1,4 @@
+backtesting==0.6.5
+pandas==2.3.3
+pyarrow==22.0.0
+pybit==5.13.0
