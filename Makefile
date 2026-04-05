@@ -1,7 +1,7 @@
 PYTHON = .venv/bin/python
 PIP = .venv/bin/pip
 
-.PHONY: venv install fetch backtest demo test clean
+.PHONY: venv install fetch backtest demo clean
 
 venv:
 	python3 -m venv .venv
@@ -18,9 +18,6 @@ backtest:
 
 demo: fetch backtest
 
-test:
-	$(PYTHON) -m unittest discover -s tests -v
-
 clean:
-	rm -rf data reports .pytest_cache
+	rm -rf data reports
 	find . -type d -name '__pycache__' -prune -exec rm -rf {} +
